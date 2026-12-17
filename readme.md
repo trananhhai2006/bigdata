@@ -1,4 +1,12 @@
+[![News Analytics · Kafka · PySpark · Streamlit](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/bigdata.svg)](https://github.com/trananhhai2006)
+
 # 🚀 HỆ THỐNG PHÂN TÍCH TIN TỨC REAL-TIME VỚI BIG DATA & AI
+
+| Tổng quan | News Analytics |
+| --- | --- |
+| Kiến trúc | Airflow điều phối thu thập tin. Kafka chuyển sự kiện cho PySpark phân tích cảm xúc, PostgreSQL lưu kết quả để Streamlit hiển thị. |
+| Kết quả thực nghiệm | Đầu ra là các bài viết kèm phân tích cảm xúc. README chưa báo cáo thông lượng hay độ trễ đầu cuối. |
+| Bắt đầu | Làm theo mục 2–3, kích hoạt DAG trong Airflow rồi đối chiếu dữ liệu trên Kafka UI và dashboard. |
 
 Dự án xây dựng một luồng xử lý dữ liệu lớn (Big Data Pipeline) thời gian thực theo kiến trúc End-to-End: Thu thập dữ liệu từ đa nguồn API, trung chuyển qua hàng đợi tin nhắn Apache Kafka, xử lý luồng & phân tích cảm xúc (Sentiment Analysis) bằng AI (Groq / Google Gemini) thông qua PySpark Structured Streaming, lưu trữ tại PostgreSQL và hiển thị trực quan trên Streamlit Dashboard.
 
