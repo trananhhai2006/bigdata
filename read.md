@@ -3,7 +3,7 @@
 # ==============================================================================
 
 # --- BƯỚC 1: Clone dự án & Di chuyển vào thư mục ---
-git clone https://github.com/hai12354/bigdata.git && cd bigdata
+git clone https://github.com/trananhhai2006/bigdata.git && cd bigdata
 
 # --- BƯỚC 2: Tạo file .env chứa API Key ---
 cat << 'EOF' > .env
