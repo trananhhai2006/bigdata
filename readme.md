@@ -1,4 +1,31 @@
-[![News Analytics · Kafka · PySpark · Streamlit](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/bigdata.svg)](https://github.com/trananhhai2006)
+[![TAH · Streaming News Analytics · Data engineering](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/assets/banners/bigdata-v3.svg)](https://github.com/trananhhai2006)
+
+## Streaming News Analytics · Pipeline prototype
+
+Track sentiment as news enters a stream. **Airflow ingestion · Streamlit dashboard.**
+
+### Problem and objective
+
+Connect incoming posts to a dashboard while handling rate limits on sentiment analysis.
+
+| Project overview | Implementation |
+| --- | --- |
+| Dataset and inputs | DummyJSON posts and RandomUser author records provide demonstration inputs. |
+| Method and architecture | Airflow and API producers → Kafka → Spark Structured Streaming with Groq or Gemini → PostgreSQL → Streamlit. |
+| Technology stack | Kafka · PySpark · PostgreSQL |
+| Repository structure | [dags](dags) · [scripts](scripts) · [spark_jobs](spark_jobs) · [app](app) |
+
+### Installation and usage
+
+Follow §2–3 to install dependencies and start the Compose services, producer and Spark job. Launch `streamlit run app/app.py`.
+
+### Experimental results, limitations and next steps
+
+No end-to-end latency benchmark is reported. Measure ingestion lag and provider fallback frequency under replayed loads.
+
+**Author and project context** · [Tran Anh Hai](https://github.com/trananhhai2006) · Data engineering. See the original Vietnamese documentation below for scope and credits.
+
+---
 
 # 🚀 HỆ THỐNG PHÂN TÍCH TIN TỨC REAL-TIME VỚI BIG DATA & AI
 
